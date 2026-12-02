@@ -821,17 +821,34 @@
   var root = document.getElementById("cc-page-root");
   if(!root) return;
 
-  /* FULL-BLEED: break out of SIDEARM's content column */
+  /* FULL-BLEED: break out of SIDEARM's content column and track the window.
+     Re-measured on resize, after SIDEARM's own layout settles, and whenever
+     the parent column changes size. */
   function makeFullBleed(){
     root.style.marginLeft = ""; root.style.marginTop = ""; root.style.width = "";
     var rect = root.getBoundingClientRect();
     var topOffset = rect.top + (window.pageYOffset || document.documentElement.scrollTop);
+    var vw = document.documentElement.clientWidth || window.innerWidth;
     root.style.marginLeft = "-" + rect.left + "px";
-    root.style.width = window.innerWidth + "px";
+    root.style.width = vw + "px";
     if(topOffset > 0) root.style.marginTop = "-" + topOffset + "px";
   }
-  if(document.readyState === "loading"){ document.addEventListener("DOMContentLoaded", makeFullBleed); } else { makeFullBleed(); }
-  window.addEventListener("resize", makeFullBleed);
+  var bleedTimer = null;
+  function scheduleFullBleed(){
+    makeFullBleed();
+    requestAnimationFrame(makeFullBleed);
+    clearTimeout(bleedTimer);
+    bleedTimer = setTimeout(makeFullBleed, 150);
+  }
+  if(document.readyState === "loading"){ document.addEventListener("DOMContentLoaded", scheduleFullBleed); } else { scheduleFullBleed(); }
+  window.addEventListener("load", scheduleFullBleed);
+  window.addEventListener("resize", scheduleFullBleed);
+  window.addEventListener("orientationchange", scheduleFullBleed);
+  if(window.ResizeObserver){
+    var ro = new ResizeObserver(function(){ scheduleFullBleed(); });
+    ro.observe(document.documentElement);
+    if(root.parentElement) ro.observe(root.parentElement);
+  }
 
   /* ==========================================
      NAVIGATION SCROLL BEHAVIOR
