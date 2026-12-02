@@ -269,13 +269,6 @@ div.navigation{display:none!important;height:0!important;overflow:hidden!importa
 #cc-page-root .contact-card-hours{margin-top:24px;padding-top:24px;border-top:1px solid rgba(255,255,255,0.1)}
 #cc-page-root .contact-card-hours strong{color:var(--gold);font-weight:600;display:block;margin-bottom:4px;font-size:0.75rem;text-transform:uppercase;letter-spacing:2px}
 #cc-page-root .contact-card-hours p{font-size:0.9rem;color:rgba(255,255,255,0.5)}
-#cc-page-root .site-footer{background:var(--navy-deep);color:rgba(255,255,255,0.4);padding:40px 0;text-align:center}
-#cc-page-root .footer-inner{display:flex;flex-direction:column;align-items:center;gap:16px}
-#cc-page-root .footer-logo img{height:40px;width:auto;display:block;opacity:0.85}
-#cc-page-root .footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 24px}
-#cc-page-root .footer-links a{font-size:0.8rem;color:rgba(255,255,255,0.4);transition:color 0.3s ease}
-#cc-page-root .footer-links a:hover{color:var(--gold)}
-#cc-page-root .footer-copy{font-size:0.75rem}
 #cc-page-root .persistent-bar{position:fixed;bottom:0;left:0;right:0;z-index:999;background:var(--navy);border-top:2px solid var(--gold);padding:12px 0;display:none;transform:translateY(100%);transition:transform 0.4s ease}
 #cc-page-root .persistent-bar.visible{transform:translateY(0)}
 #cc-page-root .persistent-bar-inner{display:flex;justify-content:center;gap:16px;max-width:var(--container-width);margin:0 auto;padding:0 24px}
@@ -450,7 +443,6 @@ div.navigation{display:none!important;height:0!important;overflow:hidden!importa
 #cc-page-root .features-eyebrow,
 #cc-page-root .testimonials-header .section-label,
 #cc-page-root .support .section-label{color:var(--glass-blue)}
-#cc-page-root .footer-tagline{font-family:var(--font-display);font-size:0.8rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--glass-blue)}
 #cc-page-root .testimonials{padding:var(--section-padding);background:var(--navy-deep);color:var(--white);position:relative;overflow:hidden}
 #cc-page-root .testimonials::before{content:'';position:absolute;bottom:-150px;left:-150px;width:550px;height:550px;border-radius:50%;background:radial-gradient(circle,rgba(255,192,0,0.07) 0%,transparent 70%);pointer-events:none}
 #cc-page-root .testimonials::after{content:'';position:absolute;top:-100px;right:-100px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(0,51,102,0.35) 0%,transparent 70%);pointer-events:none}
@@ -545,11 +537,6 @@ div.navigation{display:none!important;height:0!important;overflow:hidden!importa
 #cc-page-root .contact-office-info{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1)}
 #cc-page-root .contact-office-info strong{color:var(--gold);font-size:0.7rem;text-transform:uppercase;letter-spacing:2px;display:block;margin-bottom:5px}
 #cc-page-root .contact-office-info p{font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.8}
-#cc-page-root .footer-social{display:flex;gap:12px;align-items:center;justify-content:center}
-#cc-page-root .footer-social-link{width:34px;height:34px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;transition:all 0.3s ease}
-#cc-page-root .footer-social-link:hover{background:var(--gold);border-color:var(--gold)}
-#cc-page-root .footer-social-link:hover svg{fill:var(--navy)}
-#cc-page-root .footer-social-link svg{width:16px;height:16px;fill:rgba(255,255,255,0.45);transition:fill 0.3s ease}
 #cc-page-root .back-to-top{position:fixed;bottom:32px;right:32px;width:44px;height:44px;background:var(--gold);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:997;opacity:0;transform:translateY(16px);transition:all 0.4s ease;border:none;box-shadow:0 4px 16px rgba(0,0,0,0.2)}
 #cc-page-root .back-to-top.visible{opacity:1;transform:translateY(0)}
 #cc-page-root .back-to-top:hover{background:var(--gold-light);transform:translateY(-2px)}
@@ -722,9 +709,6 @@ div.navigation{display:none!important;height:0!important;overflow:hidden!importa
 #cc-page-root .ft-lines{margin:36px 0 32px;padding-top:28px}
 }
 #cc-page-root .urgency-banner{border-top-color:var(--glass-blue)}
-#cc-page-root .site-footer{border-top:3px solid var(--glass-blue)}
-#cc-page-root .footer-tagline{font-size:0.75rem;letter-spacing:4px}
-#cc-page-root .footer-brand{width:140px;height:auto;display:block}
 #cc-page-root .features .features-header{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:20px 48px;text-align:left;padding-bottom:28px;border-bottom:1px solid rgba(255,192,0,.3)}
 #cc-page-root .features .features-header .section-title{max-width:18ch;margin-bottom:14px}
 #cc-page-root .features .features-header .section-text{margin:0;max-width:52ch}
