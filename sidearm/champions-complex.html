@@ -3,10 +3,48 @@
   1. Add champions-complex.css to the page (custom CSS / site CSS).
   2. Paste everything below into a custom HTML block.
   Images already point at the SIDEARM CloudFront uploads.
-  TODO: the "For Toledo" logo (2 places, see ft-logo) still needs a SIDEARM URL.
-  The SIDEARM header and footer are used as-is (no nav/footer in this block).
+  The page keeps its own nav; the CSS hides SIDEARM's built-in nav bar.
   ===================================================================== -->
-<div id="champions-complex">
+<div id="cc-page-root">
+<!-- ========================================
+     NAVIGATION
+     ======================================== -->
+<nav class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <div class="nav-left">
+      <a data-scroll-to="hero" href="javascript:void(0)" class="nav-logo">
+        <img src="https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/supportutrockets.sidearmsports.com/images/2026/5/4/Primary_Logo_for_Dark_Background.png" alt="University of Toledo Athletics" class="nav-logo-img">
+      </a>
+      <a href="https://supportutrockets.com/" class="nav-home-btn" title="Go back to Rocket Fund" aria-label="Go back to Rocket Fund">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+        <span>Rocket Fund</span>
+      </a>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a data-scroll-to="for-toledo" href="javascript:void(0)">For Toledo</a>
+      <a data-scroll-to="vision" href="javascript:void(0)">Vision</a>
+      <a data-scroll-to="features" href="javascript:void(0)">Spaces</a>
+      <a data-scroll-to="testimonials" href="javascript:void(0)">Stories</a>
+      <a data-scroll-to="impact" href="javascript:void(0)">Impact</a>
+      <a data-scroll-to="timeline" href="javascript:void(0)">Timeline</a>
+      <a data-scroll-to="giving" href="javascript:void(0)">Give</a>
+      <a data-scroll-to="faq" href="javascript:void(0)">FAQ</a>
+    </div>
+    <div class="nav-right">
+      <a href="tel:4195304183" class="nav-phone-link">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        419.530.4183
+      </a>
+      <a data-scroll-to="support" href="javascript:void(0)" class="nav-contact-btn">Contact Us</a>
+    </div>
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
 <!-- ========================================
      HERO SECTION
      ======================================== -->
@@ -27,8 +65,8 @@
       <span class="line gold">For Toledo.</span>
     </h1>
     <div class="c2-cta-group">
-      <a href="#support" class="c2-primary">Make a Gift</a>
-      <a href="#vision" class="c2-secondary-link">Explore the Plans</a>
+      <a data-scroll-to="support" href="javascript:void(0)" class="c2-primary">Make a Gift</a>
+      <a data-scroll-to="vision" href="javascript:void(0)" class="c2-secondary-link">Explore the Plans</a>
     </div>
   </div>
   <div class="c2-stats" aria-label="Key project statistics">
@@ -59,7 +97,7 @@
   <div class="container">
     <div class="urgency-inner">
       <p class="urgency-text"><span class="urgency-quote">&ldquo;We&rsquo;re one step away from truly being great.&rdquo;</span> <span class="urgency-cite">Tom Moreland, VP and Director of Athletics.</span> The Champions Complex is that step.</p>
-      <a href="#giving" class="urgency-cta">Take the Step &rarr;</a>
+      <a data-scroll-to="giving" href="javascript:void(0)" class="urgency-cta">Take the Step &rarr;</a>
     </div>
   </div>
 </div>
@@ -73,7 +111,7 @@
   <div class="container ft-inner reveal">
     <p class="section-label centered">This is the Glass City</p>
     <!-- TODO(confirm): logo prepared from the image provided; replace with the official SVG from marketing. -->
-    <h2 class="ft-title" id="forToledoTitle"><img class="ft-logo" src="https://REPLACE-ME.example/for-toledo-gold.png" alt="For Toledo" width="1069" height="738"></h2>
+    <h2 class="ft-title" id="forToledoTitle"><img class="ft-logo" src="https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/supportutrockets.sidearmsports.com/images/2026/12/2/Toledo_Rockets_FORToledo_logo.png" alt="For Toledo" width="1069" height="738"></h2>
     <!-- TODO(asset): Glass City script logo can sit here when the official files arrive. -->
     <p class="ft-lead">Toledo was built by people who make things. Glass shaped under heat and pressure carried this city&rsquo;s name around the world. Our Rockets carry it now.</p>
     <ul class="ft-lines">
@@ -82,7 +120,7 @@
       <li>For the alumni who still call it home.</li>
       <li>For the next Rocket who signs here.</li>
     </ul>
-    <a href="#giving" class="c2-primary ft-cta">Make a Gift</a>
+    <a data-scroll-to="giving" href="javascript:void(0)" class="c2-primary ft-cta">Make a Gift</a>
   </div>
 </section>
 
@@ -543,7 +581,7 @@
       </div>
     </div>
     <div class="giving-cta-center reveal">
-      <a href="#support">To make a gift, call or email our team — we'll walk you through it.</a>
+      <a data-scroll-to="support" href="javascript:void(0)">To make a gift, call or email our team — we'll walk you through it.</a>
     </div>
   </div>
 </section>
@@ -721,6 +759,40 @@
 </section>
 
 <!-- ========================================
+     FOOTER
+     ======================================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <img class="footer-brand" src="https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/supportutrockets.sidearmsports.com/images/2026/12/2/Toledo_Rockets_FORToledo_logo.png" alt="For Toledo" width="1069" height="738" loading="lazy">
+      <div class="footer-social">
+        <a href="https://x.com/ToledoRockets" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Twitter / X">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/utrockets/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/UTRockets/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://www.youtube.com/@ToledoRockets" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </a>
+      </div>
+      <p class="footer-tagline">This is the Glass City</p>
+      <div class="footer-links">
+        <a href="https://utrockets.com" target="_blank" rel="noopener noreferrer">UTRockets.com</a>
+        <a href="https://supportutrockets.com/" target="_blank" rel="noopener noreferrer">Rocket Fund</a>
+        <a href="https://www.utfoundation.org/give/1923society" target="_blank" rel="noopener noreferrer">1923 Society</a>
+        <!-- TODO(confirm): keep Rise Together only if the department still uses the strategic plan name. -->
+        <a href="https://risetogethertoledo.com" target="_blank" rel="noopener noreferrer">Rise Together</a>
+      </div>
+      <p class="footer-copy">The University of Toledo Athletics. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ========================================
      PERSISTENT CONTACT BAR (MOBILE ONLY)
      ======================================== -->
 <div class="persistent-bar" id="persistentBar">
@@ -746,26 +818,68 @@
 <script>
 (function(){
   "use strict";
-  var root = document.getElementById("champions-complex");
+  var root = document.getElementById("cc-page-root");
   if(!root) return;
+
+  /* FULL-BLEED: break out of SIDEARM's content column */
+  function makeFullBleed(){
+    root.style.marginLeft = ""; root.style.marginTop = ""; root.style.width = "";
+    var rect = root.getBoundingClientRect();
+    var topOffset = rect.top + (window.pageYOffset || document.documentElement.scrollTop);
+    root.style.marginLeft = "-" + rect.left + "px";
+    root.style.width = window.innerWidth + "px";
+    if(topOffset > 0) root.style.marginTop = "-" + topOffset + "px";
+  }
+  if(document.readyState === "loading"){ document.addEventListener("DOMContentLoaded", makeFullBleed); } else { makeFullBleed(); }
+  window.addEventListener("resize", makeFullBleed);
+
+  /* ==========================================
+     NAVIGATION SCROLL BEHAVIOR
+     ========================================== */
+  var siteNav = document.getElementById("siteNav");
+  var lastScrollY = 0;
+
+  function handleNavScroll(){
+    var scrollY = window.scrollY || window.pageYOffset;
+    if(scrollY > 60){
+      siteNav.classList.add("scrolled");
+    }else{
+      siteNav.classList.remove("scrolled");
+    }
+    lastScrollY = scrollY;
+  }
+
+  /* ==========================================
+     MOBILE NAVIGATION TOGGLE
+     ========================================== */
+  var mobileToggle = document.getElementById("mobileToggle");
+  var navLinks = document.getElementById("navLinks");
+
+  mobileToggle.addEventListener("click", function(e){
+    e.preventDefault(); e.stopPropagation();
+    navLinks.classList.toggle("open");
+  }, true);
+
+  var navAnchors = navLinks.querySelectorAll("a");
+  for(var i = 0; i < navAnchors.length; i++){
+    navAnchors[i].addEventListener("click", function(){
+      navLinks.classList.remove("open");
+    });
+  }
 
   /* ==========================================
      SMOOTH SCROLL FOR NAV LINKS
      ========================================== */
-  var allNavLinks = root.querySelectorAll('a[href^="#"]');
-  for(var j = 0; j < allNavLinks.length; j++){
-    allNavLinks[j].addEventListener("click", function(e){
-      var targetId = this.getAttribute("href");
-      if(targetId && targetId !== "#"){
-        var targetEl = document.querySelector(targetId);
-        if(targetEl){
-          e.preventDefault();
-          var navHeight = 90;
-          var targetPos = targetEl.getBoundingClientRect().top + window.pageYOffset - navHeight;
-          window.scrollTo({top: targetPos, behavior: "smooth"});
-        }
+  var scrollLinks = root.querySelectorAll("[data-scroll-to]");
+  for(var j = 0; j < scrollLinks.length; j++){
+    scrollLinks[j].addEventListener("click", function(e){
+      e.preventDefault(); e.stopPropagation();
+      var el = document.getElementById(this.getAttribute("data-scroll-to"));
+      if(el){
+        var navHeight = siteNav ? siteNav.offsetHeight : 0;
+        window.scrollTo({top: window.pageYOffset + el.getBoundingClientRect().top - navHeight, behavior: "smooth"});
       }
-    });
+    }, true);
   }
 
   /* ==========================================
@@ -868,9 +982,10 @@
     }
   }
 
-  backToTop.addEventListener("click", function(){
+  backToTop.addEventListener("click", function(e){
+    e.preventDefault(); e.stopPropagation();
     window.scrollTo({top: 0, behavior: "smooth"});
-  });
+  }, true);
 
   /* ==========================================
      CHAMPIONS WALL — BAR ANIMATIONS
@@ -902,6 +1017,7 @@
     if(scrollTicking) return;
     scrollTicking = true;
     requestAnimationFrame(function(){
+      handleNavScroll();
       checkReveal();
       checkCounters();
       checkPersistentBar();
@@ -918,6 +1034,7 @@
   checkCounters();
   checkBackToTop();
   checkCWBars();
+  setTimeout(function(){ checkReveal(); checkCounters(); checkCWBars(); }, 500);
 
   /* ==========================================
      CLICK TRACKING (for SIDEARM's Google Tag Manager / GA)
@@ -941,7 +1058,8 @@
   for(let fi = 0; fi < faqItems.length; fi++){
     (function(item){
       var btn = item.querySelector(".faq-question");
-      btn.addEventListener("click", function(){
+      btn.addEventListener("click", function(e){
+        e.preventDefault(); e.stopPropagation();
         var isOpen = item.classList.contains("open");
         // Close all items
         for(let fc = 0; fc < faqItems.length; fc++){
@@ -953,7 +1071,7 @@
           item.classList.add("open");
           btn.setAttribute("aria-expanded","true");
         }
-      });
+      }, true);
     })(faqItems[fi]);
   }
 
@@ -1012,7 +1130,7 @@
     if(opener) opener.focus();
   }
 
-  if(lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+  if(lightboxClose) lightboxClose.addEventListener("click", function(e){ e.preventDefault(); e.stopPropagation(); closeLightbox(); }, true);
 
   lightbox.addEventListener("click", function(e){
     if(e.target === lightbox) closeLightbox();
